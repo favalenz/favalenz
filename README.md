@@ -1,16 +1,61 @@
-## Hi there 👋
+# Fabián Valenzuela, MSc, MBA
 
-<!--
-**HunterProxy15/HunterProxy15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Technology & Business Consultant
 
-Here are some ideas to get you started:
+**Digital Transformation | AI & Automation | IT Strategy | Telecommunications & Software Solutions**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Based in Quito, Ecuador · Open to international consulting projects
+
+## About Me
+
+Telecommunications Engineer with an MSc in Network Engineering and Telematic Services, and an MBA with a technology focus.
+
+I bring over 15 years of professional experience, combining engineering, technology management and business strategy to address complex organizational challenges.
+
+My focus is on connecting technology with business value through digital transformation, process automation, software solutions and IT infrastructure.
+
+## Areas of Expertise
+
+- Digital Transformation & Innovation
+- IT Strategy & Technology Consulting
+- Artificial Intelligence & Business Automation
+- Software Development & Systems Integration
+- Business Analytics & Intelligence
+- Telecommunications & Network Engineering
+- Project Management & Business Strategy
+
+## Education
+
+| Degree | University |
+|---|---|
+| MBA – Technology Focus | Universidad Internacional de La Rioja (UNIR) |
+| MSc – Network Engineering and Telematic Services | Universidad Politécnica de Madrid (UPM) |
+| Electronics and Telecommunications Engineering | Universidad Politécnica Salesiana (UPS) |
+
+## Selected Projects
+
+### Textil360 — Digital Transformation
+MBA capstone team project focused on digital maturity assessment, business model innovation and the design of a B2B textile management platform.
+
+### Product Catalog Synchronization
+Python-based application designed for product synchronization and data validation between commercial platforms.
+
+## Technologies & Professional Interests
+
+- Python, SQL, APIs & Git
+- AI-assisted Software Development
+- Business Process Automation
+- Cloud Computing & Distributed Systems
+- TCP/IP, VLANs, VPNs & Network Architecture
+- VoIP, SIP, DMR & Telecommunications
+- Business Intelligence & Data Analytics
+
+## Professional Philosophy
+
+> Connecting engineering, technology and business strategy to create sustainable value.
+
+## Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/fabián-valenzuela-chamorro-63b38677)
+- Location: Quito, Ecuador
+- Available for independent consulting and remote projects
